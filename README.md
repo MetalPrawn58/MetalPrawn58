@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hello, I'm MetalPrawn58 🎧
 
-<!--
-**MetalPrawn58/MetalPrawn58** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer · PHP
 
-Here are some ideas to get you started:
+> Hi all — Graphics programmer • Python & Flask • Indonesian & Thai speaker • sci-fi movies & fishing ⌨️ 💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a web developer. Hello, world. Based in Paris France.
+
+**What are you interested in?**
+Mostly performance and clean code.
+
+**What do you do outside of code?**
+Enjoys comics. Collecting hobbies faster than time.
